@@ -1,0 +1,24 @@
+[submodule "xr_teleoperate"]
+	path = xr_teleoperate
+	url = https://github.com/lknak/xr_teleoperate
+[submodule "cyclonedds"]
+	path = cyclonedds
+	url = https://github.com/eclipse-cyclonedds/cyclonedds
+[submodule "decord"]
+	path = decord
+	url = https://github.com/dmlc/decord
+[submodule "Isaac-GR00T"]
+	path = Isaac-GR00T
+	url = https://github.com/lknak/Isaac-GR00T.git
+[submodule "IsaacLab"]
+	path = IsaacLab
+	url = https://github.com/lknak/IsaacLab.git
+[submodule "IsaacLabEvalTasks"]
+	path = IsaacLabEvalTasks
+	url = https://github.com/lknak/IsaacLabEvalTasks.git
+[submodule "isaacsim"]
+	path = isaacsim
+	url = https://github.com/isaac-sim/IsaacSim.git
+[submodule "unitree_sdk2_python"]
+	path = unitree_sdk2_python
+	url = https://github.com/unitreerobotics/unitree_sdk2_python
